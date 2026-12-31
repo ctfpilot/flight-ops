@@ -5,6 +5,7 @@ import (
 	"testing"
 )
 
+// nolint:test
 func TestGenerateDeploymentID(t *testing.T) {
 	// Create a mock Dispatcher
 	dispatcher := &Dispatcher{
@@ -291,7 +292,7 @@ func TestGenerateDeploymentID(t *testing.T) {
 
 		t.Run("long flight plan and terminal names", func(t *testing.T) {
 			dispatcher.Terminal = strings.Repeat("t", 64) // 64 characters long terminal name (exceeds the 8 character limit)
-			flightPlan := strings.Repeat("f", 64)       // 64 characters long flight plan name (exceeds the 16 character limit)
+			flightPlan := strings.Repeat("f", 64)         // 64 characters long flight plan name (exceeds the 16 character limit)
 			deploymentID, err := dispatcher.generateDeploymentID(flightPlan)
 			if err != nil {
 				t.Fatalf("Expected no error, got %v", err)
