@@ -5,7 +5,7 @@ import (
 	"testing"
 )
 
-// nolint:test
+// nolint:gocyclo
 func TestGenerateDeploymentID(t *testing.T) {
 	// Create a mock Dispatcher
 	dispatcher := &Dispatcher{
