@@ -96,7 +96,7 @@ Only resource kinds allowed by the operator configuration are accepted. These in
 - `spec.flightPlanRef`: the `FlightPlan` name, for which the flight is being requested.
 - `spec.ownerID`: player or team ID.
 - `spec.terminalID`: requesting terminal or scoreboard identity, e.g. `ctfd`, `pilot-terminal`, or `custom-terminal`.
-- `spec.deploymentID`: unique identifier (UUID) for the flight.
+- `spec.deploymentID`: unique identifier for the flight, capped at max 42 chars.
 - `spec.ttl`: override for the default flight lifetime.
 - `spec.domain`: base domain used to render flight URLs
 
